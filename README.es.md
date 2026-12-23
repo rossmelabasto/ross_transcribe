@@ -169,7 +169,7 @@ Ver [CONTRIBUTING.md](CONTRIBUTING.md) y [docs/ARCHITECTURE.md](docs/ARCHITECTUR
 ## Créditos
 
 - Reconocimiento de voz: [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (CTranslate2) y los modelos [Whisper](https://github.com/openai/whisper) de OpenAI.
-- Interfaz: [questionary](https://github.com/tmbo/questionary) y [Rich](https://github.com/Textualize/rich), con colores [Catppuccin Mocha](https://catppuccin.com).
+- Interfaz: [questionary](https://github.com/tmbo/questionary) y [Rich](https://github.com/Textualize/rich), con los colores de [mi marca](https://brand.rossmel.com).
 - Los audios de la demo son de dominio público; ver [docs/demo/CREDITS.md](docs/demo/CREDITS.md).
 
 ## Licencia

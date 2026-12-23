@@ -28,7 +28,7 @@ from ross_transcribe.engine import (
 from ross_transcribe.finder import is_media
 from ross_transcribe.formats import clock, output_path, to_srt, to_text
 from ross_transcribe.i18n import t
-from ross_transcribe.ui import GREEN, MAUVE, Job, make_console, short_path
+from ross_transcribe.ui import LIME, Job, make_console, short_path
 
 
 def _ui_lang_from_argv(argv: list[str]) -> str | None:
@@ -122,7 +122,7 @@ def run(job: Job, console: Console, transcriber: Transcriber) -> int:
     for path in files:
         progress = Progress(
             TextColumn("[accent]▸[/] {task.description}"),
-            BarColumn(complete_style=MAUVE, finished_style=GREEN),
+            BarColumn(complete_style=LIME, finished_style=LIME),
             TaskProgressColumn(),
             TimeRemainingColumn(),
             console=console,

@@ -22,7 +22,7 @@ transcribe [files] [flags]                      transcribe   (no files, in a ter
 | File | Responsibility |
 |---|---|
 | `cli.py` | Flags, building a `Job`, running it with progress output. Entry point `transcribe`. |
-| `ui.py` | Interactive questionnaire, Catppuccin theme, relative ages, path truncation. |
+| `ui.py` | Interactive questionnaire, ross_brand colors, relative ages, path truncation. |
 | `engine.py` | Decoding with ffmpeg, model loading, GPU→CPU fallback, streaming segments. |
 | `formats.py` | Plain text, `[m:ss]` timestamps, SRT, output paths. Pure functions. |
 | `finder.py` | Media extensions, Downloads folder (XDG-aware), recent files, whole-machine search. |

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — 2026-12-22 — New colors
+
+- The interface uses my brand's colors, lime and purple, like the rest of the ross_ tools (it was Catppuccin Mocha).
+
 ## 0.3.0 — 2026-11-26 — record moves to ross_record
 
 - `record` is now its own project, [ross_record](https://github.com/rossmelabasto/ross_record) (package `ross-record`). The transcribe packages depend on it, so `record` keeps working after the update.

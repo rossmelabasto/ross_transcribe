@@ -168,7 +168,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/ARCHITECTURE.md](docs/ARCHITECT
 ## Credits
 
 - Speech recognition: [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (CTranslate2) and OpenAI's [Whisper](https://github.com/openai/whisper) models.
-- Interface: [questionary](https://github.com/tmbo/questionary) and [Rich](https://github.com/Textualize/rich), in [Catppuccin Mocha](https://catppuccin.com) colors.
+- Interface: [questionary](https://github.com/tmbo/questionary) and [Rich](https://github.com/Textualize/rich), in [my brand's](https://brand.rossmel.com) colors.
 - Demo audio is in the public domain — see [docs/demo/CREDITS.md](docs/demo/CREDITS.md).
 
 ## License

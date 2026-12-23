@@ -18,36 +18,37 @@ from ross_transcribe.engine import probe_duration
 from ross_transcribe.formats import clock
 from ross_transcribe.i18n import get_lang, t
 
-# Catppuccin Mocha
-MAUVE, GREEN, BLUE, PEACH, RED = "#cba6f7", "#a6e3a1", "#89b4fa", "#fab387", "#f38ba8"
-TEXT, SUBTEXT, OVERLAY, BASE = "#cdd6f4", "#a6adc8", "#6c7086", "#1e1e2e"
+# ross_brand (brand.rossmel.com), dark theme: lime leads, purple marks what you picked
+LIME, PURPLE, CYAN, ORANGE, RED = "#afff00", "#a685fe", "#00d9fc", "#fd9905", "#ff3658"
+TEXT, MUTED, BASE = "#ebebeb", "#929292", "#0a0a0a"
 
 THEME = Theme(
     {
-        "accent": MAUVE,
-        "ok": GREEN,
-        "info": BLUE,
-        "warn": PEACH,
+        "accent": LIME,
+        "ok": LIME,
+        "picked": PURPLE,
+        "info": CYAN,
+        "warn": ORANGE,
         "err": RED,
-        "dim": OVERLAY,
-        "badge": f"bold {BASE} on {MAUVE}",
+        "dim": MUTED,
+        "badge": f"bold {BASE} on {LIME}",
     }
 )
 
 QSTYLE = Style(
     [
-        ("qmark", f"fg:{MAUVE} bold"),
+        ("qmark", f"fg:{LIME} bold"),
         ("question", f"fg:{TEXT} bold"),
-        ("answer", f"fg:{GREEN} bold"),
-        ("pointer", f"fg:{MAUVE} bold"),
-        ("highlighted", f"fg:{MAUVE} bold noreverse"),
-        ("selected", f"fg:{GREEN} noreverse"),
-        ("separator", f"fg:{OVERLAY}"),
-        ("instruction", f"fg:{OVERLAY} italic"),
+        ("answer", f"fg:{PURPLE} bold"),
+        ("pointer", f"fg:{LIME} bold"),
+        ("highlighted", f"fg:{LIME} bold noreverse"),
+        ("selected", f"fg:{PURPLE} noreverse"),
+        ("separator", f"fg:{MUTED}"),
+        ("instruction", f"fg:{MUTED} italic"),
         ("text", f"fg:{TEXT}"),
-        ("disabled", f"fg:{OVERLAY} italic"),
-        ("meta", f"fg:{OVERLAY}"),
-        ("search_success", f"fg:{GREEN}"),
+        ("disabled", f"fg:{MUTED} italic"),
+        ("meta", f"fg:{MUTED}"),
+        ("search_success", f"fg:{LIME}"),
         ("search_none", f"fg:{RED}"),
     ]
 )
@@ -120,7 +121,7 @@ def _with_durations(paths: list[Path]) -> list[tuple[Path, float | None]]:
 def _answered(console: Console, message: str, answer: str) -> None:
     """Echo a checkbox answer ourselves: questionary's own summary is English-only
     ("done (2 selections)") and would repeat the duration/age columns."""
-    console.print(f"[accent]?[/] [bold]{message}[/] [ok]{answer}[/]")
+    console.print(f"[accent]?[/] [bold]{message}[/] [picked]{answer}[/]")
 
 
 def _summary(paths: list) -> str:
